@@ -115,3 +115,39 @@ body {
   white-space: nowrap;
   font-family: "forma-djr-text", sans-serif;
 }
+
+@media (max-width: 680px) {
+  .member img {
+    width: clamp(85px, 27vw, 140px);
+  }
+
+  .team {
+    gap: clamp(8px, 3vw, 16px);
+    margin-top: clamp(4px, 1vh, 10px);
+  }
+
+  .member {
+    gap: 6px;
+  }
+
+  .name-badge {
+    padding: 3px 6px;
+    max-width: clamp(85px, 27vw, 140px);
+  }
+
+  .name-badge span {
+    font-size: clamp(8px, 2.4vw, 12px);
+    white-space: normal;
+    text-align: center;
+    display: block;
+  }
+
+  .dots {
+    font-size: clamp(12px, 3vw, 20px);
+    letter-spacing: 3px;
+  }
+
+  .title-badge h1 {
+    font-size: clamp(22px, 6vw, 36px);
+  }
+}
