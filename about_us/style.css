@@ -1,0 +1,117 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #1840F2;
+  font-family: "forma-djr-text", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Pixel mosaic background */
+.bg-pixels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-pixels span {
+  position: absolute;
+  background: rgba(0, 0, 80, 0.28);
+  border-radius: 2px;
+}
+
+/* Main content */
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(24px, 4vh, 48px);
+  width: 100%;
+  padding: 0 4vw;
+}
+
+/* Title row */
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2vw, 36px);
+}
+
+.dots {
+  font-size: clamp(20px, 2.2vw, 36px);
+  color: #ADFF2F;
+  letter-spacing: 6px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.title-badge {
+  background: #ADFF2F;
+  padding: clamp(8px, 1vh, 16px) clamp(20px, 2.5vw, 48px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title-badge h1 {
+  font-size: clamp(32px, 5vw, 80px);
+  font-weight: 900;
+  color: #000;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  line-height: 1;
+  font-family: "forma-djr-text", sans-serif;
+}
+
+/* Team grid */
+.team {
+  display: flex;
+  gap: clamp(32px, 5vw, 96px);
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: clamp(10px, 2vh, 28px);
+}
+
+.member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.member img {
+  width: clamp(260px, 30vw, 500px);
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  filter: grayscale(100%);
+  margin-bottom: clamp(10px, 1.5vh, 20px);
+}
+
+.name-badge {
+  background: #ADFF2F;
+  padding: 4px 12px;
+  display: inline-block;
+}
+
+.name-badge span {
+  font-size: clamp(13px, 1.4vw, 22px);
+  font-weight: 400;
+  color: #000;
+  white-space: nowrap;
+  font-family: "forma-djr-text", sans-serif;
+}
